@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Meant to Cross Again</title>
+<meta name="description" content="Our story: two paths that found each other when the time was right.">
+<meta property="og:title" content="Meant to Cross Again">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Jost:wght@300;400&family=Cormorant+Garamond:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#ffc85c;--rose:#ff7a9c;--cream:#fff6ec;--plum:#06182c}
+*{box-sizing:border-box;margin:0}
+body{font-family:'Cormorant Garamond',Georgia,serif;background:linear-gradient(#06182c,#0d3b4f 60%,#1d5c5e) fixed;color:var(--cream);text-align:center;overflow-x:hidden;padding-bottom:40px;min-height:100vh}
+.toran{display:flex;justify-content:center;overflow:hidden;height:92px}
+.toran i{flex:none;font-style:normal;width:22px;font-size:20px;line-height:19px;transform-origin:top;animation:sway 3s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+main{max-width:440px;margin:auto;padding:0 16px}
+h1,h2{font-family:'Great Vibes',cursive}
+h1{font-size:3.2rem;font-weight:400;margin:14px 0 6px}
+#list{position:relative;margin-top:28px}
+#list::before{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:3px dashed #e8334f}
+section{position:relative;background:rgba(6,24,44,.75);border:2px solid var(--gold);border-radius:120px 120px 24px 24px;padding:26px 12px 18px;margin-bottom:34px}
+.icon{font-size:2.4rem;filter:drop-shadow(0 0 12px var(--gold))}
+h2{font-size:2rem;font-weight:400;color:var(--gold)}
+.time{display:grid;grid-template-columns:repeat(4,1fr);margin-top:12px}
+.time b{display:block;font-size:2rem;color:var(--gold);font-variant-numeric:tabular-nums}
+.done{font-size:1.4rem;color:var(--gold);margin-top:10px}
+button{font:600 1.1rem 'Cormorant Garamond',serif;background:var(--rose);color:var(--plum);border:0;border-radius:99px;padding:14px 26px;margin:6px;cursor:pointer}
+#since{margin-top:12px;font-size:1.15rem;color:var(--gold)}
+#letter:not([hidden]){animation:unfold .9s ease-out}
+@keyframes unfold{from{opacity:0;transform:scaleY(.2)}}
+#letter{background:var(--cream);color:var(--plum);border-radius:18px;padding:22px;margin-top:14px;font-size:1.15rem;line-height:1.6;white-space:pre-line}
+@media (prefers-reduced-motion:reduce){.toran i,#letter:not([hidden]){animation:none}}
+body{font-size:1.15rem}
+.door{position:fixed;top:0;bottom:0;width:50%;z-index:5;background:repeating-linear-gradient(90deg,#7a1230 0 22px,#8f1a3a 22px 44px);border:3px solid var(--gold);transition:transform 1.6s ease-in-out}
+#l{left:0}#r{right:0}
+#enter{position:fixed;z-index:6;left:50%;top:50%;translate:-50% -50%;width:150px;height:150px;border-radius:50%;background:var(--gold);box-shadow:0 0 40px var(--gold)}
+.open #l{transform:translateX(-101%)}.open #r{transform:translateX(101%)}.open #enter{display:none}
+#sky{position:relative;height:120px;margin-top:14px;font-size:2.4rem}
+#sky span{width:14%;position:absolute;top:14px;animation:float 3s ease-in-out infinite alternate}
+@keyframes float{to{transform:translateY(-14px)}}
+@media (prefers-reduced-motion:reduce){.door{transition:none}#sky span{animation:none}}
+.love{position:fixed;bottom:-50px;z-index:-1;pointer-events:none;opacity:.45;color:#ff7a9c;animation:rise linear infinite}
+@keyframes rise{to{transform:translateY(-115vh) rotate(25deg)}}
+@media (prefers-reduced-motion:reduce){.love{display:none}}
+/* story theme */
+:root{--gold:#8a6318;--rose:#e8a5b0;--cream:#fffaf2;--plum:#4a0f24}
+body{background:linear-gradient(#fffaf2,#f7dde0 55%,#ecc3c8) fixed;color:#4a0f24;font-family:Jost,system-ui,sans-serif;font-weight:300}
+h1,h2,.big,.lead{font-family:'Cormorant Garamond',Georgia,serif}
+h1{font-weight:700;font-size:2.6rem}h2{font-weight:700}
+.lead{font-size:1.35rem;margin-bottom:12px}
+section{--gold:#ffc85c;background:#5a1430;color:#fffaf2}
+#sky{filter:drop-shadow(0 2px 4px #4a0f24)}
+.ch{margin:22vh 0;line-height:1.7}.ch p{margin-top:14px}
+.ch small{letter-spacing:3px;text-transform:uppercase;color:var(--gold)}
+.big{font-size:1.9rem;font-weight:700;line-height:1.3}
+.js .ch>*{opacity:0;transform:translateY(24px);transition:1s}
+.js .ch.seen>*{opacity:1;transform:none}
+.ch.seen>:nth-child(3){transition-delay:.3s}.ch.seen>:nth-child(4){transition-delay:.9s}.ch.seen>:nth-child(5){transition-delay:1.5s}.ch.seen>:nth-child(6){transition-delay:2.2s}.ch.seen>:nth-child(7){transition-delay:3s}
+.call{display:flex;align-items:center;gap:14px;text-align:left;background:#fffaf2;border:1px solid var(--gold);border-radius:18px;padding:4px 16px 14px}
+.call+.call{margin-top:12px}.call b{font-size:2rem}
+.seen .call b{animation:ring .25s 8 alternate}
+@keyframes ring{from{transform:rotate(-18deg)}to{transform:rotate(18deg)}}
+details,#wish label{display:block;text-align:left;background:#fffaf2;border-radius:14px;padding:14px;margin-top:12px}
+@media (prefers-reduced-motion:reduce){.js .ch>*{opacity:1;transform:none;transition:none}.seen .call b{animation:none}}
+#story{position:relative;isolation:isolate}
+#threads{position:absolute;inset:0;width:100%;height:100%;z-index:-1;fill:none;stroke:#b8862f;stroke-width:2;opacity:.6;clip-path:inset(0 0 100% 0)}
+#threads path{vector-effect:non-scaling-stroke}
+</style>
+</head>
+<body>
+<div class="door" id="l"></div><div class="door" id="r"></div>
+<button id="enter">Tap to open our story</button>
+<div class="toran" id="toran" aria-hidden="true"></div>
+<main>
+<p id="vivah" class="big" hidden>Shubh Vivah, my love.<br>Today our forever begins. 🌺</p>
+<h1 id="title"></h1>
+<p class="lead">Some connections are written long before we realise it. Sometimes, life brings two people close, lets time pass, and brings them together again when the moment is right.</p>
+<p id="since"></p>
+<div id="sky" aria-hidden="true"><span id="him"><svg viewBox="-28 -12 56 96" width="100%"><g transform="translate(0 0)"><path d="M-13 33Q0 26 13 33L16 68H-16Z" fill="#f6e3b4"/><path d="M-9 68v14M9 68v14" stroke="#fff6ec" stroke-width="7"/><path d="M0 34v32" stroke="#b8862f" stroke-width="2" stroke-dasharray="2 4"/><circle cy="17" r="13" fill="#e8b48a"/><path d="M-13 14Q0-4 13 14Q0 5-13 14" fill="#2b1810"/><path d="M-7 18q3-3 6 0M1 18q3-3 6 0M-4 23q4 4 8 0" fill="none" stroke="#2b1810" stroke-width="1.5"/><path d="M-14 12Q-15-8 0-8Q16-8 14 12Q0 2-14 12" fill="#c8102e"/><circle cy="-1" r="3" fill="#ffc85c"/><path d="M-9 32Q0 66 9 32" fill="none" stroke="#ff9f1c" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 6"/></g></svg></span><span id="her"><svg viewBox="-28 -12 56 96" width="100%"><g transform="translate(0 0)"><path d="M-17 40Q-22-2 0-1Q22-2 17 40Z" fill="#a3123a" stroke="#ffc85c" stroke-width="2"/><path d="M-14 34Q0 24 14 34L24 82H-24Z" fill="#d6214f"/><path d="M-21 74h42" stroke="#ffc85c" stroke-width="4"/><circle cy="17" r="13" fill="#e8b48a"/><path d="M-13 14Q0-4 13 14Q0 5-13 14" fill="#2b1810"/><path d="M-7 18q3-3 6 0M1 18q3-3 6 0M-4 23q4 4 8 0" fill="none" stroke="#2b1810" stroke-width="1.5"/><circle cy="10" r="1.8" fill="#e8334f"/><circle cy="4" r="2.5" fill="#ffc85c"/><path d="M-9 32Q0 66 9 32" fill="none" stroke="#ff9f1c" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 6"/></g></svg></span></div>
+<p>Every day, we walk a little closer</p>
+<div id="story"><svg id="threads" viewBox="0 0 100 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0C50 40 50 80 8 150S20 250 50 285V400"/><path d="M100 0C50 40 50 80 92 150S80 250 50 285V400"/></svg>
+<article class="ch"><small>Chapter one</small><h2>The First Connection</h2><p>Somewhere in the past, two families crossed paths.</p><p>A connection was waiting to become a story.</p></article>
+<article class="ch"><small>Chapter two</small><h2>Not Yet</h2><p>Sometimes, the opportunity comes before the right moment.</p><p>Life had other plans, and time had its own way of unfolding.</p></article>
+<article class="ch"><small>Chapter three</small><h2>The Unexpected Day</h2><p>October.</p><p>Without any plan between them, two families reached for each other on the very same day.</p><p>What once waited was suddenly ready.</p><p class="big">One day.<br>One connection.</p></article>
+<article class="ch"><small>Chapter four</small><h2>The Right Time</h2><p>Perhaps it was coincidence. Perhaps it was destiny. Or perhaps it was a blessing from above.</p><p>Somewhere between destiny and divine blessings, two paths found their way to each other.</p></article>
+</div>
+<h2>Our days ahead</h2>
+<div id="list"></div>
+<article class="ch"><p>We didn’t find each other at the first opportunity.<br>We found each other when the time was right.</p><p class="big">MEANT TO CROSS AGAIN.</p><p>And this time, it’s forever. ❤️</p></article>
+<article class="ch"><h2>Little secrets</h2><details><summary>✉️ When you miss me</summary><p>Look at the countdown. Every second that passes brings me closer to you.</p></details><details><summary>✉️ When you wonder why us</summary><p>Because life gave us a second crossing, and I am so glad it did.</p></details></article>
+
+<article class="ch"><h2>Our memory jar</h2><button id="jar">🫙 Draw today’s note</button><p id="note" class="lead" aria-live="polite"></p></article>
+<button id="open">💌 Open my letter</button>
+<p id="letter" hidden></p>
+</main>
+<script>
+// EDIT THESE
+const TITLE = "Meant to Cross Again";
+const LETTER = "My love,\nsince that first conversation on 1 November, every day has brought me closer to you.\nOur families introduced us. My heart did the rest.\nI can't wait to see you smile, hold your hand and walk those seven steps together.\n\nYours, always ❤️";
+const EVENTS = [
+  ["🌹", "The day we first meet", "2027-03-27T00:00:00+05:30", "Today I finally see you 🥹"],
+  ["💍", "Our engagement", "2027-03-31T00:00:00+05:30", "We're engaged!"],
+  [`<svg viewBox="0 0 260 200" width="100%" role="img" aria-label="Bride and groom under a decorated mandap"><circle cx="20" cy="20" r="11" fill="none" stroke="#ff7a9c" stroke-width="7" stroke-dasharray="2 6"/><circle cx="240" cy="24" r="11" fill="none" stroke="#ffc85c" stroke-width="7" stroke-dasharray="2 6"/><path d="M30 58Q130-30 230 58Z" fill="#e8334f" stroke="#ffc85c" stroke-width="3"/><circle cx="130" cy="12" r="6" fill="#ffc85c"/><path d="M40 58V180M220 58V180M20 184H240" stroke="#ffc85c" stroke-width="7"/><path d="M40 60q22 30 45 0q22 30 45 0q22 30 45 0q22 30 45 0" fill="none" stroke="#ff9f1c" stroke-width="8" stroke-linecap="round" stroke-dasharray="1 9"/><path d="M34 100Q0 80 6 50Q34 68 34 100M226 100Q260 80 254 50Q226 68 226 100" fill="#3fa34d"/><g transform="translate(0 97)"><g transform="translate(83 0)"><path d="M-13 33Q0 26 13 33L16 68H-16Z" fill="#f6e3b4"/><path d="M-9 68v14M9 68v14" stroke="#fff6ec" stroke-width="7"/><path d="M0 34v32" stroke="#b8862f" stroke-width="2" stroke-dasharray="2 4"/><circle cy="17" r="13" fill="#e8b48a"/><path d="M-13 14Q0-4 13 14Q0 5-13 14" fill="#2b1810"/><path d="M-7 18q3-3 6 0M1 18q3-3 6 0M-4 23q4 4 8 0" fill="none" stroke="#2b1810" stroke-width="1.5"/><path d="M-14 12Q-15-8 0-8Q16-8 14 12Q0 2-14 12" fill="#c8102e"/><circle cy="-1" r="3" fill="#ffc85c"/><path d="M-9 32Q0 66 9 32" fill="none" stroke="#ff9f1c" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 6"/></g><g transform="translate(177 0)"><path d="M-17 40Q-22-2 0-1Q22-2 17 40Z" fill="#a3123a" stroke="#ffc85c" stroke-width="2"/><path d="M-14 34Q0 24 14 34L24 82H-24Z" fill="#d6214f"/><path d="M-21 74h42" stroke="#ffc85c" stroke-width="4"/><circle cy="17" r="13" fill="#e8b48a"/><path d="M-13 14Q0-4 13 14Q0 5-13 14" fill="#2b1810"/><path d="M-7 18q3-3 6 0M1 18q3-3 6 0M-4 23q4 4 8 0" fill="none" stroke="#2b1810" stroke-width="1.5"/><circle cy="10" r="1.8" fill="#e8334f"/><circle cy="4" r="2.5" fill="#ffc85c"/><path d="M-9 32Q0 66 9 32" fill="none" stroke="#ff9f1c" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 6"/></g></g><path d="M130 135q22 26 0 40q-22-14 0-40" fill="#ff9f1c"/><path d="M130 152q10 13 0 22q-10-9 0-22" fill="#ffe27a"/><path d="M112 174h36l-7 10h-22z" fill="#c4623a"/><g transform="translate(24 168)"><circle r="13" fill="#d9962b"/><path d="M-10-12q10-20 20 0z" fill="#3fa34d"/><circle cy="-17" r="6" fill="#8a5a2b"/></g><g transform="translate(236 168)"><circle r="13" fill="#d9962b"/><path d="M-10-12q10-20 20 0z" fill="#3fa34d"/><circle cy="-17" r="6" fill="#8a5a2b"/></g></svg>`, "Our wedding", "2027-04-08T00:00:00+05:30", "Shubh Vivah! Forever starts now 🌺"]
+];
+const $ = id => document.getElementById(id);
+$("title").textContent = TITLE;
+$("letter").textContent = LETTER;
+function garland(){
+$("toran").innerHTML = "";
+for (let i = 0; i < Math.ceil(innerWidth / 22) + 2; i++) {
+  const s = document.createElement("i");
+  s.innerHTML = "🏵️<br>".repeat(i % 2 ? 2 : 4) + "🍃";
+  s.style.animationDelay = -i / 3 + "s";
+  $("toran").appendChild(s);
+}
+}
+garland();
+addEventListener("resize", garland);
+function since(){
+  const t = new Date();
+  const days = (Date.UTC(t.getFullYear(), t.getMonth(), t.getDate()) - Date.UTC(2026, 10, 1)) / 86400000;
+  $("since").textContent = `${days} days of us talking, and a lifetime to go 💞`;
+}
+since(); setInterval(since, 1000);
+const start = new Date("2026-11-01T00:00:00+05:30"), wed = new Date("2027-04-08T00:00:00+05:30");
+const near = Math.min(1, Math.max(0, (Date.now() - start) / (wed - start)));
+$("him").style.left = near * 37 + "%";
+$("her").style.right = near * 37 + "%";
+$("enter").onclick = () => document.body.classList.add("open");
+function tick(){
+  $("list").innerHTML = EVENTS.map(([icon, name, date, message]) => {
+    const s = Math.floor((new Date(date) - Date.now()) / 1000);
+    const body = s <= 0 ? `<p class="done">${message}</p>` :
+      `<div class="time">${[["days",s/86400],["hours",s/3600%24],["mins",s/60%60],["secs",s%60]].map(([l,v]) => `<div><b>${Math.floor(v)}</b>${l}</div>`).join("")}</div>`;
+    return `<section><div class="icon">${icon}</div><h2>${name}</h2>${body}</section>`;
+  }).join("");
+}
+tick(); setInterval(tick, 1000);
+$("open").onclick = () => { $("letter").hidden = false; $("letter").scrollIntoView({behavior:"smooth"}); };
+</script>
+<script>
+for (let i = 0; i < 24; i++) {
+  const h = document.createElement("span");
+  h.className = "love"; h.setAttribute("aria-hidden", "true");
+  h.textContent = ["🌸","❀","✿","✦","❀"][i % 5];
+  h.style.left = (i * 41 % 96) + "%";
+  h.style.fontSize = 14 + i * 7 % 24 + "px";
+  h.style.animationDuration = 9 + i % 7 + "s";
+  h.style.animationDelay = -i * 1.3 + "s";
+  document.body.appendChild(h);
+}
+</script>
+<script>
+document.documentElement.classList.add("js");
+const seer = new IntersectionObserver(list => list.forEach(e => { if (e.isIntersecting) e.target.classList.add("seen"); }), {threshold: .2});
+document.querySelectorAll(".ch").forEach(c => seer.observe(c));
+</script>
+<script>
+function scrolled(){
+  const box = document.getElementById("story").getBoundingClientRect();
+  const drawn = Math.min(1, Math.max(0, (innerHeight * .75 - box.top) / box.height));
+  document.getElementById("threads").style.clipPath = `inset(0 0 ${100 - drawn * 100}% 0)`;
+  // dusk to sunrise
+  const t = Math.min(1, scrollY / Math.max(1, document.body.scrollHeight - innerHeight));
+  document.body.style.background = `linear-gradient(hsl(${275 + 130 * t} 45% ${78 + 16 * t}%), hsl(${320 + 75 * t} 60% ${84 + 2 * t}%)) fixed`;
+}
+addEventListener("scroll", scrolled, {passive: true}); addEventListener("resize", scrolled); scrolled();
+
+// the letter writes itself
+let typing;
+document.getElementById("open").onclick = () => {
+  const letter = document.getElementById("letter");
+  let i = matchMedia("(prefers-reduced-motion: reduce)").matches ? LETTER.length : 0;
+  clearInterval(typing);
+  letter.hidden = false;
+  typing = setInterval(() => { letter.textContent = LETTER.slice(0, ++i); if (i >= LETTER.length) clearInterval(typing); }, 45);
+  letter.scrollIntoView({behavior: "smooth", block: "center"});
+};
+
+// One note for each day, 28 December 2026 to 9 April 2027
+const NOTES = [
+ "This year brought you into my story. That is my favourite part of it.",
+ "I kept a small wish today, and it had your name on it.",
+ "Somewhere in India, someone I care about is having her day. I hope it is kind.",
+ "Last day of the year. The next one has us in it.",
+ "Happy New Year. This is the year I get to call you mine.",
+ "I hope something made you laugh today.",
+ "Every conversation with you makes the distance feel smaller.",
+ "I like knowing that we share the same sky.",
+ "Tell me one small thing about your day. I want all of them.",
+ "You are my favourite thought between two busy hours.",
+ "Some days I smile for no reason. Then I remember it is you.",
+ "I am learning you slowly, and I love every page.",
+ "Please eat on time today. Someone far away cares.",
+ "A good morning from me, whenever this reaches you.",
+ "I wonder what your laugh sounds like across a breakfast table.",
+ "Your dreams matter to me. I want to hear them.",
+ "If today was hard, rest. I am on your side.",
+ "I saved a story to tell you. Ask me.",
+ "Home is starting to sound like a person.",
+ "I like the way we are finding our own words.",
+ "Wherever today takes you, take my good wishes along.",
+ "One more day done. One day closer.",
+ "I hope our home has sunlight, noise and plenty of tea.",
+ "You make waiting feel like a beautiful thing.",
+ "I will ask about your favourite song. Have it ready.",
+ "Patience was never my talent. You are teaching me.",
+ "Today I am grateful that time gave us another chance.",
+ "I picture us walking with nowhere to be.",
+ "Your happiness is becoming part of mine.",
+ "Even silly talks with you are worth keeping.",
+ "I want to know what comforts you, so I can learn it.",
+ "Somewhere between hello and goodnight, I missed you.",
+ "We are two people writing one story.",
+ "I am already looking forward to your next hello.",
+ "January is ending, and my smile is not.",
+ "A new month. Two months or less until I see you.",
+ "I want to celebrate your smallest wins with you.",
+ "You deserve gentleness today, including from yourself.",
+ "I have many questions for you, and a lifetime to ask them.",
+ "Our first cup of chai together is on my mind.",
+ "I hope you felt loved today.",
+ "Distance is only the part before the good part.",
+ "I am trying to become someone you can lean on.",
+ "What made you happy as a child? Tell me.",
+ "I like the future more with you in it.",
+ "May your day be as warm as your heart.",
+ "Some promises are quiet. Mine is to listen.",
+ "Tomorrow is for love, but you do not need a date for mine.",
+ "Happy Valentine’s Day. Next year, I want to say it beside you.",
+ "I am still smiling from yesterday’s thought of you.",
+ "Our differences will be fun to discover.",
+ "I will let you win some arguments. Only some.",
+ "Your family raised someone wonderful.",
+ "I think of you when something good happens.",
+ "Whatever you are working on, I believe in you.",
+ "One day these waiting days will be our sweet memory.",
+ "I want us to stay curious about each other.",
+ "If you are tired, this is a soft shoulder in words.",
+ "We do not have to be perfect, only kind.",
+ "I count days now, and I never used to.",
+ "You and I, learning to be we.",
+ "Next month, I finally meet you.",
+ "February is short, and I am thankful for that.",
+ "This is the month. I see you this month.",
+ "I keep practising my first hello.",
+ "What if I forget everything and just smile?",
+ "I hope you are as excited as I am.",
+ "Every night now ends one sleep closer.",
+ "I want to remember the first moment exactly.",
+ "A little nervous, a lot happy.",
+ "You have been words and a voice. Soon, you will be beside me.",
+ "I wonder who will speak first.",
+ "My heart has already started packing.",
+ "Take care of yourself. I have plans to meet you.",
+ "A couple of weeks feels long and short together.",
+ "I will look for your smile first.",
+ "There is so much I want to say in person.",
+ "Thank you for waiting with me.",
+ "Pretending to be calm is not working.",
+ "Ten days to go. I keep checking the calendar.",
+ "Nine sleeps. I hope you are sleeping better than me.",
+ "Soon there will be no screen between us.",
+ "One week. Just one.",
+ "Six days, and my smile gives me away.",
+ "Five days. I am rehearsing and failing.",
+ "Four days. You are very close now.",
+ "Three days. I can hardly think of anything else.",
+ "Two days. Breathe with me.",
+ "Tomorrow I meet you.",
+ "Today I finally see you. Hello, my love.",
+ "Now I have seen your smile, and I want it every day.",
+ "Meeting you made everything feel real.",
+ "Tomorrow we make our promise in front of everyone we love.",
+ "Today we are engaged. My heart is full.",
+ "One week to forever.",
+ "You are my fiancée, and soon my wife.",
+ "Five days until our seven steps.",
+ "I will hold your hand through every ritual.",
+ "May our families’ blessings stay with us always.",
+ "I choose you, today and after all the celebrations.",
+ "Tomorrow we begin our forever. Sleep well.",
+ "Today I marry you. Meant to cross again, and never to part.",
+ "Good morning, my wife. This is only the beginning."
+];
+document.getElementById("jar").onclick = () => {
+  const d = new Date();
+  const day = (Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(2026, 11, 28)) / 86400000;
+  document.getElementById("note").textContent = NOTES[Math.min(NOTES.length - 1, Math.max(0, day))];
+};
+
+// wedding-day surprise; add ?wedding to the link to preview it
+if (Date.now() >= wed || location.search === "?wedding") {
+  document.getElementById("vivah").hidden = false;
+  for (let i = 0; i < 40; i++) {
+    const petal = document.createElement("span");
+    petal.className = "love"; petal.textContent = ["🌸","🌺","🏵️"][i % 3];
+    petal.style.cssText = `left:${i * 37 % 96}%;font-size:28px;opacity:1;z-index:4;animation-duration:${5 + i % 5}s;animation-delay:${-i * .4}s`;
+    document.body.appendChild(petal);
+  }
+}
+</script>
+</body>
+</html>
